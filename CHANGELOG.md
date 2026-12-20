@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Added a prominent full-width image preview and a dedicated introduction to aespa's Winter (金冬天) in the README, plugin locale copy and package description.
+- Updated the marketplace description to introduce the theme's Winter (金冬天) photo story.
+
 ## 1.0.3
 
 - Removed the sidebar's right divider and inset edge highlight in both light and dark themes, so the frosted paper flows directly into the collage.
